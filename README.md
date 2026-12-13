@@ -25,3 +25,7 @@ _Improved collaboration between students.
 
 * 5. Privacy and Safety
 The proposed service should avoid displaying private personal information publicly.
+
+* 6. Problem Statement Details
+The Course File Space project aims to solve the problem of scattered university course materials.
+Students need one organized place to access, share, and manage their study files easily.
