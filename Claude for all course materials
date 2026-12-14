@@ -1,0 +1,41 @@
+ Team Documentation
+
+=> Project Name
+Cloud Campus - Course File Space
+
+=> Project Overview
+Cloud Campus is a shared space that helps university students access and organize their course materials in one place.
+
+The project aims to make educational resources easier to find, share, and manage.
+
+=>Team Members
+
+ 1. Ibrahim
+- Create and maintain team documentation.
+- Organize project documentation files.
+- Submit changes through Pull Requests.
+
+ 2. Rana
+- Review team contributions.
+- Check submitted changes.
+- Approve Pull Requests.
+- Merge approved changes into the main branch.
+
+=> Team Workflow
+
+1. Each member works on a separate branch.
+2. Project changes are committed with clear messages.
+3. A Pull Request is created for each contribution.
+4. The other team member reviews the changes.
+5. Changes are approved before merging.
+6. Approved changes are merged into the main branch.
+
+=> Documentation Guidelines
+
+- Keep documentation clear and organized.
+- Use descriptive file names.
+- Update documentation when project information changes.
+- Avoid duplicate files and content.
+
+$ Project Goal $
+Provide university students with one organized place to access and share course materials.
