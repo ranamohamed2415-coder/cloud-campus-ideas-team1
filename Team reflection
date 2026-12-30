@@ -1,5 +1,7 @@
+# Team Reflection
+
 Through this mini project, we learned how to collaborate effectively on GitHub by creating a shared repository, organizing our work into four clear Issues, and managing changes safely using separate branches.
 We also practiced writing meaningful commit messages, opening Pull Requests, and reviewing each other's work before merging it into the main branch.
-The easiest step for us was creating the Issues and editing the Markdown files directly through the GitHub web interface.
-The most challenging part was coordinating the Pull Request reviews and making sure every branch was merged in the right order without overwriting changes. 
+The easiest step for us was creating the Issues and editing the Markdown files directly through the GitHub web interface. 
+The most challenging part was coordinating the Pull Request reviews and making sure every branch was merged in the right order without overwriting changes.
 Overall, this project gave us practical confidence in the core GitHub workflow used by real teams.
